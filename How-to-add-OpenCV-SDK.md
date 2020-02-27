@@ -13,3 +13,4 @@ Requirement: Android Studio 3.6
 9. Android Studio -> File -> Project Structure... -> Dependencies -> Add Dependencies -> 3 Module Dependencies
 10. Select `app` -> Add `openCVLibrary349` -> Apply
 11. Open `Gradle Scripts/build.gradle(Module: openCVLibrary349)`
+12. Change `compileSdkVersion 29`, `minSdkVersion 24`, `targetSdkVersion 29` -> Sync Now
